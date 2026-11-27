@@ -1,0 +1,185 @@
+@import "tailwindcss";
+
+:root {
+  /* Primary Brand Colors */
+  --forest-green: #123D2B;
+  --deep-botanical: #174B35;
+  --dark-evergreen: #0D2C20;
+  --fresh-green: #36945D;
+  --natural-green: #5C9B6D;
+  --soft-sage: #A8C3A9;
+
+  /* Light Backgrounds */
+  --pure-white: #FFFFFF;
+  --warm-off-white: #FCFDF9;
+  --soft-cream: #F5F7F0;
+  --pale-sage: #EDF3EA;
+  --light-green-surface: #E5EFE4;
+
+  /* Typography Colors */
+  --text-primary: #202C25;
+  --text-secondary: #5E6C62;
+  --text-muted: #879188;
+  --text-light: #DDE8DF;
+
+  /* Borders & Dividers */
+  --border-light: #E5EAE4;
+  --border-medium: #D6DED5;
+  --border-dark: #BAC8BA;
+
+  /* Accent Colors */
+  --muted-gold: #D9AE55;
+  --warm-gold: #E8B94F;
+  --soft-sand: #F2E8D3;
+
+  /* Functional Colors */
+  --status-success: #2E8B57;
+  --status-warning: #D99A36;
+  --status-error: #C94C4C;
+  --status-info: #4685A5;
+}
+
+@theme inline {
+  --color-forest: var(--forest-green);
+  --color-botanical: var(--deep-botanical);
+  --color-evergreen: var(--dark-evergreen);
+  --color-fresh: var(--fresh-green);
+  --color-natural: var(--natural-green);
+  --color-sage: var(--soft-sage);
+
+  --color-white: var(--pure-white);
+  --color-offwhite: var(--warm-off-white);
+  --color-cream: var(--soft-cream);
+  --color-pale-sage: var(--pale-sage);
+  --color-surface-green: var(--light-green-surface);
+  --color-sand: var(--soft-sand);
+
+  --color-ink: var(--text-primary);
+  --color-ink-secondary: var(--text-secondary);
+  --color-ink-muted: var(--text-muted);
+  --color-ink-light: var(--text-light);
+
+  --color-border-light: var(--border-light);
+  --color-border-medium: var(--border-medium);
+  --color-border-dark: var(--border-dark);
+
+  --color-gold: var(--muted-gold);
+  --color-gold-warm: var(--warm-gold);
+
+  --color-success: var(--status-success);
+  --color-warning: var(--status-warning);
+  --color-error: var(--status-error);
+  --color-info: var(--status-info);
+
+  --font-display: var(--font-manrope), system-ui, -apple-system, sans-serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: light;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--warm-off-white);
+  color: var(--text-primary);
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  font-size: 1rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-manrope), system-ui, -apple-system, sans-serif;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+/* Fluid Typography System matching specification */
+.type-h1 {
+  font-size: clamp(2.25rem, 4.2vw, 4rem); /* ~36px mobile -> 64px desktop */
+  line-height: 1.08;
+  font-weight: 700;
+  letter-spacing: -0.028em;
+}
+
+.type-h2 {
+  font-size: clamp(1.75rem, 3vw, 2.875rem); /* ~28px mobile -> 46px desktop */
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.022em;
+}
+
+.type-h3 {
+  font-size: clamp(1.3125rem, 1.8vw, 1.875rem); /* ~21px mobile -> 30px desktop */
+  line-height: 1.25;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+.type-h4 {
+  font-size: clamp(1.125rem, 1.3vw, 1.375rem); /* ~18px mobile -> 22px desktop */
+  line-height: 1.35;
+  font-weight: 600;
+}
+
+/* Global Container matching 1280px max-width & responsive side padding */
+.container-editorial {
+  width: 100%;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+@media (min-width: 768px) {
+  .container-editorial {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container-editorial {
+    padding-left: 64px;
+    padding-right: 64px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .container-editorial {
+    padding-left: 80px;
+    padding-right: 80px;
+    max-width: 1360px;
+  }
+}
+
+/* Accessible focus ring */
+:focus-visible {
+  outline: 2px solid var(--fresh-green);
+  outline-offset: 2px;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--soft-cream);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-dark);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--natural-green);
+}
