@@ -62,7 +62,7 @@ export function BrandMark({
               isLight ? "text-[#DDE8DF]" : "text-[#39483F]"
             }`}
           >
-            Veterinary &amp; Animal Nutrition
+            Animal &amp; Feed Supplement Manufacture
           </span>
         )}
       </div>

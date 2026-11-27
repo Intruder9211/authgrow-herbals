@@ -125,17 +125,10 @@ export function Hero({ settings }: { settings: PublicWebsiteSettings }) {
                       {settings.siteName} Portfolio
                     </p>
                     <p className="text-[13.5px] font-medium text-[#39483F]">
-                      Cattle Nutrition, Poultry Supplements &amp; Veterinary Care
+                      Cattle Nutrition &amp; Poultry Supplements
                     </p>
                   </div>
                 </div>
-                <Link
-                  href="/gallery"
-                  className="group inline-flex items-center gap-1.5 text-[13.5px] font-bold text-[#123D2B] hover:text-[#36945D] transition-colors shrink-0"
-                >
-                  Original Product Gallery
-                  <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
-                </Link>
               </div>
             </div>
 
@@ -155,9 +148,13 @@ export function Hero({ settings }: { settings: PublicWebsiteSettings }) {
                 />
               </div>
               <div>
-                <p className="text-[11px] font-bold uppercase tracking-[0.1em] text-[#36945D]">
+                <Link
+                  href="/products"
+                  className="inline-flex items-center gap-1 text-[11px] font-bold uppercase tracking-[0.1em] text-[#36945D] hover:text-[#123D2B] underline-offset-2 hover:underline transition-colors"
+                >
                   Original Product Range
-                </p>
+                  <ArrowRight className="h-3 w-3" />
+                </Link>
                 <p className="mt-0.5 text-[13.5px] font-bold leading-snug text-[#18231D]">
                   Oliv, AG-Shakti, Hemolyte &amp; Respi-2
                 </p>

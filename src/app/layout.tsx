@@ -24,7 +24,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(COMPANY.siteUrl),
   title: {
-    default: `${COMPANY.name} | Veterinary & Animal Nutrition Solutions`,
+    default: `${COMPANY.name} | Animal & Feed Supplement Manufacture`,
     template: `%s | ${COMPANY.name}`,
   },
   description:
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${COMPANY.name} | Veterinary & Animal Nutrition`,
+    title: `${COMPANY.name} | Animal & Feed Supplement Manufacture`,
     description:
       "Growing Health. Nurturing Life. Thoughtfully developed veterinary and animal nutrition solutions.",
     images: ["/images/hero-cattle.jpg"],

@@ -47,7 +47,6 @@ export function Footer({
                 { label: "Home", href: "/" },
                 { label: "About Us", href: "/about" },
                 { label: "Product Catalogue", href: "/products" },
-                { label: "Original Gallery", href: "/gallery" },
                 { label: "Quality Assurance", href: "/quality" },
                 { label: "Become a Distributor", href: "/distributors" },
                 { label: "Contact Us", href: "/contact" },

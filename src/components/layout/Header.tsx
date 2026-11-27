@@ -4,7 +4,7 @@ import React, { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { ChevronDown, Menu, X, ArrowRight, ExternalLink } from "lucide-react";
+import { ChevronDown, Menu, X, ArrowRight, ExternalLink, PhoneCall } from "lucide-react";
 import { BrandMark } from "./BrandMark";
 import type { PublicCategory, PublicWebsiteSettings } from "@/lib/data-service";
 
@@ -12,7 +12,6 @@ const NAV_ITEMS = [
   { label: "Home", href: "/" },
   { label: "About Us", href: "/about" },
   { label: "Products", href: "/products", hasDropdown: true },
-  { label: "Gallery", href: "/gallery" },
   { label: "Quality", href: "/quality" },
   { label: "Become a Distributor", href: "/distributors" },
   { label: "Contact Us", href: "/contact" },
@@ -111,6 +110,17 @@ export function Header({
           >
             IndiaMART Catalog
             <ExternalLink className="h-3 w-3" />
+          </a>
+          <span className="hidden lg:inline text-[#E8B94F]" aria-hidden="true">
+            |
+          </span>
+          <a
+            href={`tel:${settings.contactPhone.replace(/[^+\d]/g, "")}`}
+            className="hidden lg:inline-flex items-center gap-1.5 text-[#DDE8DF] font-medium hover:text-[#E8B94F] transition-colors"
+            title={`Call ${settings.contactPhone}`}
+          >
+            <PhoneCall className="h-3 w-3 text-[#E8B94F]" />
+            Hindi &amp; English Call Support
           </a>
         </p>
       </div>
