@@ -17,10 +17,10 @@
   --light-green-surface: #E5EFE4;
 
   /* Typography Colors */
-  --text-primary: #202C25;
-  --text-secondary: #5E6C62;
-  --text-muted: #879188;
-  --text-light: #DDE8DF;
+  --text-primary: #18231D;
+  --text-secondary: #39483F;
+  --text-muted: #54645B;
+  --text-light: #E8F1EB;
 
   /* Borders & Dividers */
   --border-light: #E5EAE4;
@@ -75,63 +75,64 @@
   --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
 }
 
-html {
-  scroll-behavior: smooth;
-  color-scheme: light;
-}
-
-@media (prefers-reduced-motion: reduce) {
+@layer base {
   html {
-    scroll-behavior: auto;
+    scroll-behavior: smooth;
+    color-scheme: light;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    background-color: var(--warm-off-white);
+    color: var(--text-primary);
+    font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+    font-size: 1rem;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-manrope), system-ui, -apple-system, sans-serif;
+    letter-spacing: -0.02em;
   }
 }
 
-body {
-  background-color: var(--warm-off-white);
-  color: var(--text-primary);
-  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
-  font-size: 1rem;
-  line-height: 1.65;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  overflow-x: hidden;
-}
-
-h1, h2, h3, h4, h5, h6 {
-  font-family: var(--font-manrope), system-ui, -apple-system, sans-serif;
-  letter-spacing: -0.02em;
-  color: var(--text-primary);
-}
-
-/* Fluid Typography System matching specification */
+/* Fluid Typography System */
 .type-h1 {
-  font-size: clamp(2.25rem, 4.2vw, 4rem); /* ~36px mobile -> 64px desktop */
-  line-height: 1.08;
-  font-weight: 700;
+  font-size: clamp(2.25rem, 4.1vw, 3.95rem);
+  line-height: 1.09;
+  font-weight: 800;
   letter-spacing: -0.028em;
 }
 
 .type-h2 {
-  font-size: clamp(1.75rem, 3vw, 2.875rem); /* ~28px mobile -> 46px desktop */
-  line-height: 1.15;
+  font-size: clamp(1.75rem, 3vw, 2.85rem);
+  line-height: 1.16;
   font-weight: 700;
   letter-spacing: -0.022em;
 }
 
 .type-h3 {
-  font-size: clamp(1.3125rem, 1.8vw, 1.875rem); /* ~21px mobile -> 30px desktop */
+  font-size: clamp(1.3125rem, 1.8vw, 1.875rem);
   line-height: 1.25;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: -0.015em;
 }
 
 .type-h4 {
-  font-size: clamp(1.125rem, 1.3vw, 1.375rem); /* ~18px mobile -> 22px desktop */
+  font-size: clamp(1.125rem, 1.3vw, 1.375rem);
   line-height: 1.35;
   font-weight: 600;
 }
 
-/* Global Container matching 1280px max-width & responsive side padding */
+/* Global Container */
 .container-editorial {
   width: 100%;
   max-width: 1280px;
@@ -161,6 +162,17 @@ h1, h2, h3, h4, h5, h6 {
     padding-right: 80px;
     max-width: 1360px;
   }
+}
+
+/* Subtle architectural dot grid background helper */
+.bg-botanical-grid {
+  background-image: radial-gradient(rgba(18, 61, 43, 0.11) 1.15px, transparent 1.15px);
+  background-size: 24px 24px;
+}
+
+.bg-botanical-grid-dark {
+  background-image: radial-gradient(rgba(232, 185, 79, 0.16) 1.15px, transparent 1.15px);
+  background-size: 28px 28px;
 }
 
 /* Accessible focus ring */

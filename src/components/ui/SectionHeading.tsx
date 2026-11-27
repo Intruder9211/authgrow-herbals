@@ -31,19 +31,19 @@ export function SectionHeading({
     >
       {eyebrow && (
         <div
-          className={`inline-flex items-center gap-2.5 mb-3 ${
+          className={`inline-flex items-center gap-2.5 mb-3.5 ${
             isCentered ? "justify-center" : ""
           }`}
         >
           <span
             aria-hidden="true"
-            className={`h-[1.5px] w-6 ${
-              isDark ? "bg-[#D9AE55]" : "bg-[#36945D]"
+            className={`h-[2px] w-7 ${
+              isDark ? "bg-[#E8B94F]" : "bg-[#36945D]"
             }`}
           />
           <span
-            className={`text-[11px] font-semibold uppercase tracking-[0.14em] ${
-              isDark ? "text-[#D9AE55]" : "text-[#174B35]"
+            className={`text-[12px] font-bold uppercase tracking-[0.13em] ${
+              isDark ? "text-[#E8B94F]" : "text-[#174B35]"
             }`}
           >
             {eyebrow}
@@ -52,15 +52,15 @@ export function SectionHeading({
       )}
       <Tag
         className={`${headingSizeClass} ${
-          isDark ? "text-white" : "text-[#202C25]"
+          isDark ? "text-white" : "text-[#18231D]"
         }`}
       >
         {title}
       </Tag>
       {description && (
         <p
-          className={`mt-4 text-[15px] md:text-[17px] leading-[1.65] ${
-            isDark ? "text-[#DDE8DF]" : "text-[#5E6C62]"
+          className={`mt-4 text-[16px] md:text-[17.5px] leading-[1.68] ${
+            isDark ? "text-[#EDF3EA]" : "text-[#39483F]"
           }`}
         >
           {description}

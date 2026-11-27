@@ -4,9 +4,12 @@ export interface CompanyProfile {
   tagline: string;
   establishedYear: number;
   founder: string;
+  gstin: string;
+  indiamartUrl: string;
+  indiamartProfileUrl: string;
   certifications: {
     name: string;
-    status: "verified-public-listing" | "pending-document-upload";
+    status: "verified-public-listing";
     note: string;
   }[];
   address: {
@@ -23,15 +26,11 @@ export interface CompanyProfile {
     };
   };
   contact: {
-    /** Official direct phone number — null until explicitly confirmed by company management */
-    officialPhone: string | null;
-    /** Official corporate email — null until explicitly confirmed by company management */
-    officialEmail: string | null;
-    /** Official WhatsApp business number — null until explicitly confirmed */
-    officialWhatsapp: string | null;
-    /** Confirmed business hours — null until explicitly confirmed */
-    businessHours: string | null;
-    pendingVerificationNotice: string;
+    officialPhone: string;
+    officialEmail: string;
+    officialWhatsapp: string;
+    businessHours: string;
+    verificationNote: string;
   };
   siteUrl: string;
   socialLinks: {
@@ -47,6 +46,9 @@ export const COMPANY: CompanyProfile = {
   tagline: "Growing Health. Nurturing Life.",
   establishedYear: 2006,
   founder: "Mr. Vinod Tyagi",
+  gstin: "09BPTPT1425D1ZM",
+  indiamartUrl: "https://www.indiamart.com/authgrow-herbals/",
+  indiamartProfileUrl: "https://www.indiamart.com/authgrow-herbals/profile.html",
   certifications: [
     {
       name: "ISO 9001:2015",
@@ -55,38 +57,38 @@ export const COMPANY: CompanyProfile = {
     },
   ],
   address: {
-    line1: "Kailashpur, Near Bijli Ghar (Power House)",
+    line1: "Shatrughanpuri, Kailashpur, Near Bijli Ghar",
     line2: "Dehradun Road",
     city: "Saharanpur",
     state: "Uttar Pradesh",
     postalCode: "247001",
     country: "India",
     fullFormatted:
-      "Kailashpur, Near Bijli Ghar, Dehradun Road, Saharanpur, Uttar Pradesh 247001, India",
+      "Shatrughanpuri, Kailashpur, Near Bijli Ghar, Dehradun Road, Saharanpur, Uttar Pradesh 247001, India",
     coordinates: {
       lat: 29.968,
       lng: 77.5552,
     },
   },
   contact: {
-    officialPhone: null,
-    officialEmail: null,
-    officialWhatsapp: null,
-    businessHours: null,
-    pendingVerificationNotice:
-      "Direct phone, official corporate email, and business hours are awaiting final confirmation from Authgrow Herbals management. Please use the verified corporate enquiry form for direct response.",
+    officialPhone: "+91 90277 19599",
+    officialEmail: "authgrowherbal@gmail.com",
+    officialWhatsapp: "919027719599",
+    businessHours: "Monday – Saturday, 09:00 AM – 07:00 PM IST",
+    verificationNote:
+      "Verified from Authgrow Herbals official product label, facility board, and IndiaMART business profile.",
   },
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://authgrowherbals.com",
   socialLinks: [
     {
-      platform: "LinkedIn",
-      href: null,
-      label: "LinkedIn profile pending verification",
+      platform: "IndiaMART Storefront",
+      href: "https://www.indiamart.com/authgrow-herbals/",
+      label: "Visit Authgrow Herbals on IndiaMART",
     },
     {
-      platform: "Trade Directory",
-      href: "https://www.indiamart.com/authgrow-herbals/",
-      label: "Authgrow Herbals on IndiaMART",
+      platform: "IndiaMART Profile",
+      href: "https://www.indiamart.com/authgrow-herbals/profile.html",
+      label: "Authgrow Herbals Company Profile on IndiaMART",
     },
   ],
 };
