@@ -35,7 +35,7 @@ export function HomeFeaturedProducts({
         </div>
 
         <MotionReveal>
-          <ProductGrid products={products} columns={4} />
+          <ProductGrid products={products} columns={5} />
         </MotionReveal>
       </div>
     </section>

@@ -37,10 +37,10 @@ export function ProductCard({ product, priority = false }: ProductCardProps) {
         </span>
       </Link>
 
-      <div className="flex flex-1 flex-col justify-between p-5 sm:p-6 bg-[#FCFDF9]">
+      <div className="flex flex-1 flex-col justify-between p-4 sm:p-5 bg-[#FCFDF9]">
         <div>
-          <div className="flex items-center justify-between gap-2">
-            <span className="text-[11.5px] font-bold uppercase tracking-[0.09em] text-[#36945D]">
+          <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-1">
+            <span className="text-[10px] font-bold uppercase tracking-[0.04em] text-[#36945D] whitespace-nowrap">
               {product.categoryName}
             </span>
             <a
@@ -48,7 +48,7 @@ export function ProductCard({ product, priority = false }: ProductCardProps) {
               target="_blank"
               rel="noopener noreferrer"
               title={`View ${product.name} on IndiaMART`}
-              className="inline-flex items-center gap-1 text-[11.5px] font-semibold text-[#54645B] hover:text-[#123D2B] transition-colors"
+              className="inline-flex shrink-0 items-center gap-1 text-[11px] font-semibold text-[#54645B] hover:text-[#123D2B] transition-colors"
             >
               IndiaMART
               <ExternalLink className="h-3 w-3" />
@@ -64,13 +64,13 @@ export function ProductCard({ product, priority = false }: ProductCardProps) {
           </p>
         </div>
 
-        <div className="mt-5 pt-4 border-t border-[#E5EAE4] flex items-center justify-between gap-3">
-          <span className="text-[12.5px] font-medium text-[#54645B] truncate">
+        <div className="mt-4 pt-3.5 border-t border-[#E5EAE4] flex flex-wrap items-center justify-between gap-2">
+          <span className="text-[12px] font-medium text-[#54645B] truncate">
             {product.targetSpecies.slice(0, 2).join(" · ")}
           </span>
           <Link
             href={`/products/${product.slug}`}
-            className="inline-flex items-center gap-1.5 rounded-[6px] bg-[#EDF3EA] px-3 py-1.5 text-[13.5px] font-bold text-[#123D2B] group-hover:bg-[#123D2B] group-hover:text-white transition-all duration-200 shrink-0"
+            className="inline-flex items-center gap-1 rounded-[6px] bg-[#EDF3EA] px-2.5 py-1.5 text-[12.5px] font-bold text-[#123D2B] group-hover:bg-[#123D2B] group-hover:text-white transition-all duration-200 shrink-0"
           >
             View Details
             <ArrowRight className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-0.5" />

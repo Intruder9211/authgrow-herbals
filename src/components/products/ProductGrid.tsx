@@ -4,17 +4,21 @@ import { ProductCard } from "./ProductCard";
 
 interface ProductGridProps {
   products: PublicProduct[];
-  columns?: 3 | 4;
+  columns?: 3 | 4 | 5;
 }
 
 export function ProductGrid({ products, columns = 4 }: ProductGridProps) {
   const gridClass =
     columns === 3
       ? "grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"
+      : columns === 5
+      ? "grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5"
       : "grid-cols-1 sm:grid-cols-2 lg:grid-cols-4";
 
+  const gapClass = columns === 5 ? "gap-4 xl:gap-5" : "gap-6";
+
   return (
-    <div className={`grid gap-6 ${gridClass}`}>
+    <div className={`grid ${gapClass} ${gridClass}`}>
       {products.map((product, index) => (
         <ProductCard
           key={product.id}
