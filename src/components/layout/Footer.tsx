@@ -140,6 +140,17 @@ export function Footer({
           <p>
             &copy; {currentYear} {settings.siteName}. All rights reserved.
           </p>
+          <p className="text-[#DDE8DF]">
+            Built with ❤️ by{" "}
+            <a
+              href="https://clownbros.vercel.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-[#E8B94F] hover:underline"
+            >
+              clownbros
+            </a>
+          </p>
           <div className="flex items-center gap-6 font-medium">
             <Link
               href="/privacy-policy"
